@@ -34,8 +34,7 @@
 #####Heading 5 link [Heading link](https://github.com/pandao/editor.md "Heading link")
 ######Heading 6 link [Heading link](https://github.com/pandao/editor.md "Heading link")
 
-##Headers (Underline)
-
+<!--Esto es solo un comentario-->
 H1 Header (Underline)
 =============
 
